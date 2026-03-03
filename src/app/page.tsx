@@ -52,7 +52,7 @@ export default function HomePage() {
             { text: "Watch Demo", href: "#how-it-works" },
           ]}
           background={{ variant: "sparkles-gradient" }}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/a-modern-clean-creator-dashboard-interfa-1772524690173-8bfe8cde.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/a-modern-clean-creator-dashboard-interfa-1772524690173-8bfe8cde.png?_wi=1"
           imageAlt="LinkBase Creator Dashboard"
           mediaAnimation="slide-up"
           frameStyle="browser"
@@ -70,17 +70,17 @@ export default function HomePage() {
               id: 1,
               tag: "Smart Links",              title: "Auto-Content Sync",              subtitle: "Your latest content automatically updates",              description:
                 "Connect YouTube, Instagram, TikTok, Spotify, or blogs. Your bio link stays fresh with the latest content. No manual updates needed. Just set it once and forget it.",              imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/illustration-showing-automated-workflow--1772524689954-b2b38655.png"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/illustration-showing-automated-workflow--1772524689954-b2b38655.png?_wi=1"},
             {
               id: 2,
               tag: "E-Commerce",              title: "Built-In Store",              subtitle: "Sell digital products, courses, and services directly",              description:
                 "No need for separate platforms. Sell presets, ebooks, courses, physical products, or offer coaching sessions. Accept payments via UPI, cards, and net banking. Get paid instantly.",              imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/e-commerce-store-builder-interface-showi-1772524690086-2ee4dfa5.png"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/e-commerce-store-builder-interface-showi-1772524690086-2ee4dfa5.png?_wi=1"},
             {
               id: 3,
               tag: "Analytics",              title: "Deep Insights",              subtitle: "Know exactly what's working",              description:
                 "See which links get the most clicks, which visitors convert to buyers, traffic source breakdown, and revenue per link. Make data-driven decisions to grow faster.",              imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/analytics-dashboard-showing-charts-metri-1772524690045-8eb97785.png"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/analytics-dashboard-showing-charts-metri-1772524690045-8eb97785.png?_wi=1"},
             {
               id: 4,
               tag: "Audience",              title: "Build Your List",              subtitle: "Collect emails and WhatsApp numbers",              description:
@@ -123,13 +123,13 @@ export default function HomePage() {
           products={[
             {
               id: "1",              name: "Lightroom Presets",              price: "₹299",              imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/professional-preview-of-a-lightroom-phot-1772524690075-dc770ea2.png"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/professional-preview-of-a-lightroom-phot-1772524690075-dc770ea2.png?_wi=1"},
             {
               id: "2",              name: "Online Course",              price: "₹1,999",              imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/online-course-thumbnail-showing-video-pl-1772524689994-fe699ca0.png"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/online-course-thumbnail-showing-video-pl-1772524689994-fe699ca0.png?_wi=1"},
             {
               id: "3",              name: "1:1 Coaching",              price: "₹5,000",              imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/1-1-coaching-or-consultation-service-int-1772524690008-ca2b8e32.png"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/1-1-coaching-or-consultation-service-int-1772524690008-ca2b8e32.png?_wi=1"},
             {
               id: "4",              name: "Digital Guide",              price: "₹199",              imageSrc:
                 "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/digital-ebook-or-guide-cover-design-show-1772524690032-a98947cd.png"},
