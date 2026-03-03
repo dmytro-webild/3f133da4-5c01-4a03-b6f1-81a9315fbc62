@@ -6,43 +6,26 @@ import { ServiceWrapper } from "@/components/ServiceWrapper";
 import Tag from "@/tag/Tag";
 
 const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
+  variable: "--font-inter",  subsets: ["latin"],
 });
 
 const openSans = Open_Sans({
-  variable: "--font-open-sans",
-  subsets: ["latin"],
+  variable: "--font-open-sans",  subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "LinkBase - One Link for Everything | Creator Hub",
-  description: "LinkBase combines links, store, email, analytics, and automation in one platform. Sell products, grow your audience, and make more money from your bio link.",
-  keywords: "bio link, link in bio, linktree alternative, creator platform, sell online, affiliate links",
-  metadataBase: new URL("https://linkbase.com"),
+  title: "LinkBase - One Link for Everything | Creator Hub",  description: "LinkBase combines links, store, email, analytics, and automation in one platform. Sell products, grow your audience, and make more money from your bio link.",  keywords: "bio link, link in bio, linktree alternative, creator platform, sell online, affiliate links",  metadataBase: new URL("https://linkbase.com"),
   alternates: {
-    canonical: "https://linkbase.com",
-  },
+    canonical: "https://linkbase.com"},
   openGraph: {
-    title: "LinkBase - One Link That Replaces 10 Tools",
-    description: "The all-in-one creator platform for links, store, email, analytics, and automation.",
-    url: "https://linkbase.com",
-    siteName: "LinkBase",
-    images: [
+    title: "LinkBase - One Link That Replaces 10 Tools",    description: "The all-in-one creator platform for links, store, email, analytics, and automation.",    url: "https://linkbase.com",    siteName: "LinkBase",    images: [
       {
-        url: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/a-modern-clean-creator-dashboard-interfa-1772524690173-8bfe8cde.png",
-        alt: "LinkBase Dashboard",
-      },
+        url: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/a-modern-clean-creator-dashboard-interfa-1772524690173-8bfe8cde.png",        alt: "LinkBase Dashboard"},
     ],
-    type: "website",
-  },
+    type: "website"},
   twitter: {
-    card: "summary_large_image",
-    title: "LinkBase - Your All-In-One Creator Platform",
-    description: "One link that replaces 10 tools. Bio links, store, email, analytics, and automation.",
-    images: [
-      "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/a-modern-clean-creator-dashboard-interfa-1772524690173-8bfe8cde.png",
-    ],
+    card: "summary_large_image",    title: "LinkBase - Your All-In-One Creator Platform",    description: "One link that replaces 10 tools. Bio links, store, email, analytics, and automation.",    images: [
+      "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/a-modern-clean-creator-dashboard-interfa-1772524690173-8bfe8cde.png"],
   },
   robots: {
     index: true,

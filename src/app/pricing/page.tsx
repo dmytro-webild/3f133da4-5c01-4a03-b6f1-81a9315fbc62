@@ -46,51 +46,22 @@ export default function PricingPage() {
           tag="Plans"
           plans={[
             {
-              id: "free",
-              badge: "Great to Start",
-              badgeIcon: undefined,
-              price: "Free",
-              subtitle: "Perfect for testing",
-              buttons: [{ text: "Get Started", href: "/signup" }],
+              id: "free",              badge: "Great to Start",              badgeIcon: undefined,
+              price: "Free",              subtitle: "Perfect for testing",              buttons: [{ text: "Get Started", href: "/signup" }],
               features: [
-                "Unlimited links",
-                "1 product",
-                "100 contacts",
-                "Basic analytics",
-                "Powered by LinkBase branding",
-              ],
+                "Unlimited links",                "1 product",                "100 contacts",                "Basic analytics",                "Powered by LinkBase branding"],
             },
             {
-              id: "pro",
-              badge: "Most Popular",
-              badgeIcon: undefined,
-              price: "₹199/mo",
-              subtitle: "For growing creators",
-              buttons: [{ text: "Start Free Trial", href: "/signup" }],
+              id: "pro",              badge: "Most Popular",              badgeIcon: undefined,
+              price: "₹199/mo",              subtitle: "For growing creators",              buttons: [{ text: "Start Free Trial", href: "/signup" }],
               features: [
-                "Unlimited links & products",
-                "5,000 contacts",
-                "90-day analytics",
-                "All block types",
-                "Custom domain",
-                "Remove LinkBase branding",
-              ],
+                "Unlimited links & products",                "5,000 contacts",                "90-day analytics",                "All block types",                "Custom domain",                "Remove LinkBase branding"],
             },
             {
-              id: "business",
-              badge: "For Teams",
-              badgeIcon: undefined,
-              price: "₹499/mo",
-              subtitle: "For teams and agencies",
-              buttons: [{ text: "Contact Sales", href: "/contact" }],
+              id: "business",              badge: "For Teams",              badgeIcon: undefined,
+              price: "₹499/mo",              subtitle: "For teams and agencies",              buttons: [{ text: "Contact Sales", href: "/contact" }],
               features: [
-                "Everything in Pro",
-                "50,000 contacts",
-                "Unlimited analytics",
-                "Priority support",
-                "Team collaboration",
-                "White label option",
-              ],
+                "Everything in Pro",                "50,000 contacts",                "Unlimited analytics",                "Priority support",                "Team collaboration",                "White label option"],
             },
           ]}
           animationType="slide-up"
@@ -103,27 +74,20 @@ export default function PricingPage() {
         <AboutMetric
           title="Why LinkBase Offers the Best Value for Creators"
           useInvertedBackground={false}
+          metricsAnimation="blur-reveal"
           metrics={[
             {
               icon: Users,
-              label: "Active Creators",
-              value: "50K+",
-            },
+              label: "Active Creators",              value: "50K+"},
             {
               icon: TrendingUp,
-              label: "Average Revenue Increase",
-              value: "3.5x",
-            },
+              label: "Average Revenue Increase",              value: "3.5x"},
             {
               icon: ShoppingCart,
-              label: "Products Sold",
-              value: "2M+",
-            },
+              label: "Products Sold",              value: "2M+"},
             {
               icon: Mail,
-              label: "Emails Sent",
-              value: "100M+",
-            },
+              label: "Emails Sent",              value: "100M+"},
           ]}
         />
       </div>
