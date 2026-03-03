@@ -95,7 +95,7 @@ export default function HomePage() {
 
       <div id="about" data-section="about">
         <AboutMetric
-          title="Why Creators Choose LinkBase Over Everyone Else"
+          title="Join 50K+ Creators: Why You Should Choose LinkBase Over Everyone Else"
           useInvertedBackground={false}
           metricsAnimation="blur-reveal"
           metrics={[
