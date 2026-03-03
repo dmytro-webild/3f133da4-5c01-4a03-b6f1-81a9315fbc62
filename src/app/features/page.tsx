@@ -53,7 +53,7 @@ export default function FeaturesPage() {
               description:
                 "Connect YouTube, Instagram, TikTok, Spotify, or blogs. Your bio link stays fresh with the latest content. No manual updates needed. Just set it once and forget it. Our AI keeps your profile current 24/7.",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/illustration-showing-automated-workflow--1772524689954-b2b38655.png",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/illustration-showing-automated-workflow--1772524689954-b2b38655.png?_wi=2",
             },
             {
               id: 2,
@@ -63,7 +63,7 @@ export default function FeaturesPage() {
               description:
                 "No need for separate platforms. Sell presets, ebooks, courses, physical products, or offer coaching sessions. Accept payments via UPI, cards, and net banking. Get paid instantly with secure transactions.",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/e-commerce-store-builder-interface-showi-1772524690086-2ee4dfa5.png",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/e-commerce-store-builder-interface-showi-1772524690086-2ee4dfa5.png?_wi=2",
             },
             {
               id: 3,
@@ -73,7 +73,7 @@ export default function FeaturesPage() {
               description:
                 "See which links get the most clicks, which visitors convert to buyers, traffic source breakdown, and revenue per link. Make data-driven decisions to grow faster and optimize your strategy.",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/analytics-dashboard-showing-charts-metri-1772524690045-8eb97785.png",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/analytics-dashboard-showing-charts-metri-1772524690045-8eb97785.png?_wi=2",
             },
           ]}
           textboxLayout="default"
@@ -94,21 +94,21 @@ export default function FeaturesPage() {
               name: "Lightroom Presets",
               price: "₹299",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/professional-preview-of-a-lightroom-phot-1772524690075-dc770ea2.png",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/professional-preview-of-a-lightroom-phot-1772524690075-dc770ea2.png?_wi=2",
             },
             {
               id: "2",
               name: "Online Course",
               price: "₹1,999",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/online-course-thumbnail-showing-video-pl-1772524689994-fe699ca0.png",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/online-course-thumbnail-showing-video-pl-1772524689994-fe699ca0.png?_wi=2",
             },
             {
               id: "3",
               name: "1:1 Coaching",
               price: "₹5,000",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/1-1-coaching-or-consultation-service-int-1772524690008-ca2b8e32.png",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/1-1-coaching-or-consultation-service-int-1772524690008-ca2b8e32.png?_wi=2",
             },
           ]}
           gridVariant="three-columns-all-equal-width"
