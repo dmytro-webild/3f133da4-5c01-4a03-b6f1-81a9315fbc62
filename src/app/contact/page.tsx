@@ -48,7 +48,7 @@ export default function ContactPage() {
           useInvertedBackground={false}
           mediaAnimation="blur-reveal"
           mediaPosition="right"
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/a-modern-clean-creator-dashboard-interfa-1772524690173-8bfe8cde.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUyh1ASeUb7s2EmMrRoOeGAvW/a-modern-clean-creator-dashboard-interfa-1772524690173-8bfe8cde.png?_wi=2"
           inputPlaceholder="your@email.com"
           buttonText="Subscribe Free"
           termsText="We respect your inbox. Unsubscribe anytime. No spam, just helpful tips for creators."
