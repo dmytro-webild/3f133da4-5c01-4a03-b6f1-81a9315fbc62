@@ -39,6 +39,7 @@ export default function HomePage() {
           brandName="LinkBase"
           navItems={navItems}
           className="rounded-full backdrop-blur-md"
+          button={{ text: "Get Started", href: "/signup" }}
         />
       </div>
 
